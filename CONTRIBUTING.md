@@ -22,7 +22,7 @@ The development-only `llm/skills` Composer plugin restores the Changelog skill
 from the reviewed GitHub source in `skills.json`; generated files are ignored by
 Git. Use `composer skills:show` to inspect it and
 `composer skills:update --from=github` for an explicit refresh within the
-configured `^0.4.0` version range (stable `0.4.x` releases, starting at `0.4.0`).
+configured `^0.7.1` version range (stable `0.7.x` releases, starting at `0.7.1`).
 With `auto-sync: true`, Composer also synchronizes skills after install/update;
 `--no-scripts` suppresses this automatic step. Review `skills.json` before
 changing that range.
