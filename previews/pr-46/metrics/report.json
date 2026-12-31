@@ -406,7 +406,7 @@
         "authors": {
             "GitHub": {
                 "nbFiles": 8,
-                "commits": 43,
+                "commits": 44,
                 "additions": 214,
                 "removes": 61
             },
@@ -496,7 +496,7 @@
                 "filename": "\/home\/runner\/work\/framework\/framework\/tests\/ConsumerSkillTest.php",
                 "classname": "FastForward\\Framework\\Tests\\ConsumerSkillTest",
                 "assertions": "2",
-                "time": "0.054284"
+                "time": "0.069068"
             },
             "FastForward\\Framework\\Tests\\ServiceProvider\\FrameworkServiceProviderTest": {
                 "nbExternals": 6,
@@ -511,7 +511,7 @@
                 "filename": "\/home\/runner\/work\/framework\/framework\/tests\/ServiceProvider\/FrameworkServiceProviderTest.php",
                 "classname": "FastForward\\Framework\\Tests\\ServiceProvider\\FrameworkServiceProviderTest",
                 "assertions": "78",
-                "time": "0.009787"
+                "time": "0.008270"
             }
         },
         "nbSuites": 2,
@@ -588,9 +588,9 @@
                 "github_watchers": 0,
                 "github_forks": 0,
                 "github_open_issues": 2,
-                "download_total": 18747,
-                "download_monthly": 4590,
-                "download_daily": 446,
+                "download_total": 18754,
+                "download_monthly": 4597,
+                "download_daily": 453,
                 "favers": 0,
                 "name": "fast-forward\/container",
                 "installed": "1.10.1",
