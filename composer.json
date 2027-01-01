@@ -27,7 +27,7 @@
     ],
     "require": {
         "php": "^8.3",
-        "fast-forward/clock": "^1.1",
+        "fast-forward/clock": "^1.2",
         "fast-forward/config": "^1.7.5",
         "fast-forward/container": "^1.10.1",
         "fast-forward/defer": "^1.1",
