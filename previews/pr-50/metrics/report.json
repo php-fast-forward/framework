@@ -1,0 +1,769 @@
+{
+    "FastForward\\Framework\\Tests\\ServiceProvider\\FrameworkServiceProviderTest": {
+        "name": "FastForward\\Framework\\Tests\\ServiceProvider\\FrameworkServiceProviderTest",
+        "interface": false,
+        "abstract": false,
+        "final": true,
+        "methods": [
+            {
+                "name": "setUp",
+                "role": null,
+                "public": false,
+                "private": true,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getFactoriesWillReturnAggregatedServiceProviderFactories",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getExtensionsWillReturnAggregatedServiceProviderExtensions",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            }
+        ],
+        "nbMethodsIncludingGettersSetters": 3,
+        "nbMethods": 3,
+        "nbMethodsPrivate": 1,
+        "nbMethodsPublic": 2,
+        "nbMethodsGetter": 0,
+        "nbMethodsSetters": 0,
+        "wmc": 5,
+        "ccn": 3,
+        "ccnMethodMax": 2,
+        "externals": [
+            "PHPUnit\\Framework\\TestCase",
+            "FastForward\\Framework\\ServiceProvider\\FrameworkServiceProvider",
+            "FastForward\\EventDispatcher\\ServiceProvider\\EventDispatcherServiceProvider",
+            "FastForward\\Http\\ServiceProvider\\HttpServiceProvider",
+            "FastForward\\Clock\\ServiceProvider\\ClockServiceProvider",
+            "FastForward\\Container\\Factory\\ServiceFactory",
+            "FastForward\\Clock\\ServiceProvider\\ClockServiceProvider",
+            "FastForward\\Container\\Factory\\ServiceFactory",
+            "FastForward\\Container\\Factory\\ServiceFactory",
+            "FastForward\\Http\\ServiceProvider\\HttpServiceProvider",
+            "FastForward\\EventDispatcher\\ServiceProvider\\EventDispatcherServiceProvider",
+            "FastForward\\Clock\\ServiceProvider\\ClockServiceProvider"
+        ],
+        "parents": [
+            "PHPUnit\\Framework\\TestCase"
+        ],
+        "implements": [],
+        "lcom": 1,
+        "length": 39,
+        "vocabulary": 10,
+        "volume": 129.56,
+        "difficulty": 1.72,
+        "effort": 223.12,
+        "level": 0.58,
+        "bugs": 0.04,
+        "time": 12,
+        "intelligentContent": 75.23,
+        "number_operators": 8,
+        "number_operands": 31,
+        "number_operators_unique": 1,
+        "number_operands_unique": 9,
+        "cloc": 12,
+        "loc": 44,
+        "lloc": 32,
+        "mi": 88.15,
+        "mIwoC": 51.97,
+        "commentWeight": 36.18,
+        "kanDefect": 0.61,
+        "relativeStructuralComplexity": 121,
+        "relativeDataComplexity": 0,
+        "relativeSystemComplexity": 121,
+        "totalStructuralComplexity": 363,
+        "totalDataComplexity": 0,
+        "totalSystemComplexity": 363,
+        "package": "FastForward\\Framework\\Tests\\ServiceProvider\\",
+        "pageRank": 0.29,
+        "afferentCoupling": 0,
+        "efferentCoupling": 6,
+        "instability": 1,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\ClassMetric"
+    },
+    "FastForward\\Framework\\Tests\\ServiceProvider\\": {
+        "name": "FastForward\\Framework\\Tests\\ServiceProvider\\",
+        "classes": [
+            "FastForward\\Framework\\Tests\\ServiceProvider\\FrameworkServiceProviderTest"
+        ],
+        "outgoing_class_dependencies": [
+            "PHPUnit\\Framework\\TestCase",
+            "FastForward\\Framework\\ServiceProvider\\FrameworkServiceProvider",
+            "FastForward\\EventDispatcher\\ServiceProvider\\EventDispatcherServiceProvider",
+            "FastForward\\Http\\ServiceProvider\\HttpServiceProvider",
+            "FastForward\\Clock\\ServiceProvider\\ClockServiceProvider",
+            "FastForward\\Container\\Factory\\ServiceFactory"
+        ],
+        "outgoing_package_dependencies": [
+            "PHPUnit\\Framework\\",
+            "FastForward\\Framework\\ServiceProvider\\",
+            "FastForward\\EventDispatcher\\ServiceProvider\\",
+            "FastForward\\Http\\ServiceProvider\\",
+            "FastForward\\Clock\\ServiceProvider\\",
+            "FastForward\\Container\\Factory\\"
+        ],
+        "abstraction": 0,
+        "instability": 1,
+        "dependent_instabilities": {
+            "FastForward\\Framework\\ServiceProvider\\": 0.8
+        },
+        "distance": 0,
+        "normalized_distance": 0,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\PackageMetric"
+    },
+    "FastForward\\Framework\\Tests\\ConsumerSkillTest": {
+        "name": "FastForward\\Framework\\Tests\\ConsumerSkillTest",
+        "interface": false,
+        "abstract": false,
+        "final": true,
+        "methods": [
+            {
+                "name": "testBundledConsumerIntegration",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            }
+        ],
+        "nbMethodsIncludingGettersSetters": 1,
+        "nbMethods": 1,
+        "nbMethodsPrivate": 0,
+        "nbMethodsPublic": 1,
+        "nbMethodsGetter": 0,
+        "nbMethodsSetters": 0,
+        "wmc": 1,
+        "ccn": 1,
+        "ccnMethodMax": 1,
+        "externals": [
+            "PHPUnit\\Framework\\TestCase",
+            "Symfony\\Component\\Process\\Process"
+        ],
+        "parents": [
+            "PHPUnit\\Framework\\TestCase"
+        ],
+        "implements": [],
+        "lcom": 1,
+        "length": 23,
+        "vocabulary": 11,
+        "volume": 79.57,
+        "difficulty": 2,
+        "effort": 159.13,
+        "level": 0.5,
+        "bugs": 0.03,
+        "time": 9,
+        "intelligentContent": 39.78,
+        "number_operators": 5,
+        "number_operands": 18,
+        "number_operators_unique": 2,
+        "number_operands_unique": 9,
+        "cloc": 4,
+        "loc": 17,
+        "lloc": 13,
+        "mi": 96.39,
+        "mIwoC": 62.26,
+        "commentWeight": 34.14,
+        "kanDefect": 0.15,
+        "relativeStructuralComplexity": 49,
+        "relativeDataComplexity": 0,
+        "relativeSystemComplexity": 49,
+        "totalStructuralComplexity": 49,
+        "totalDataComplexity": 0,
+        "totalSystemComplexity": 49,
+        "package": "FastForward\\Framework\\Tests\\",
+        "pageRank": 0.29,
+        "afferentCoupling": 0,
+        "efferentCoupling": 2,
+        "instability": 1,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\ClassMetric"
+    },
+    "FastForward\\Framework\\Tests\\": {
+        "name": "FastForward\\Framework\\Tests\\",
+        "classes": [
+            "FastForward\\Framework\\Tests\\ConsumerSkillTest"
+        ],
+        "outgoing_class_dependencies": [
+            "PHPUnit\\Framework\\TestCase",
+            "Symfony\\Component\\Process\\Process"
+        ],
+        "outgoing_package_dependencies": [
+            "PHPUnit\\Framework\\",
+            "Symfony\\Component\\Process\\"
+        ],
+        "abstraction": 0,
+        "instability": 1,
+        "dependent_instabilities": [],
+        "distance": 0,
+        "normalized_distance": 0,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\PackageMetric"
+    },
+    "FastForward\\Framework\\ServiceProvider\\FrameworkServiceProvider": {
+        "name": "FastForward\\Framework\\ServiceProvider\\FrameworkServiceProvider",
+        "interface": false,
+        "abstract": false,
+        "final": true,
+        "methods": [
+            {
+                "name": "__construct",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            }
+        ],
+        "nbMethodsIncludingGettersSetters": 1,
+        "nbMethods": 1,
+        "nbMethodsPrivate": 0,
+        "nbMethodsPublic": 1,
+        "nbMethodsGetter": 0,
+        "nbMethodsSetters": 0,
+        "wmc": 1,
+        "ccn": 1,
+        "ccnMethodMax": 1,
+        "externals": [
+            "FastForward\\Container\\ServiceProvider\\AggregateServiceProvider",
+            "FastForward\\Http\\ServiceProvider\\HttpServiceProvider",
+            "FastForward\\EventDispatcher\\ServiceProvider\\EventDispatcherServiceProvider",
+            "FastForward\\Clock\\ServiceProvider\\ClockServiceProvider"
+        ],
+        "parents": [
+            "FastForward\\Container\\ServiceProvider\\AggregateServiceProvider"
+        ],
+        "implements": [],
+        "lcom": 1,
+        "length": 0,
+        "vocabulary": 0,
+        "volume": 0,
+        "difficulty": 0,
+        "effort": 0,
+        "level": 0,
+        "bugs": 0,
+        "time": 0,
+        "intelligentContent": 0,
+        "number_operators": 0,
+        "number_operands": 0,
+        "number_operators_unique": 0,
+        "number_operands_unique": 0,
+        "cloc": 20,
+        "loc": 28,
+        "lloc": 8,
+        "mi": 219.3,
+        "mIwoC": 171,
+        "commentWeight": 48.3,
+        "kanDefect": 0.15,
+        "relativeStructuralComplexity": 1,
+        "relativeDataComplexity": 0,
+        "relativeSystemComplexity": 1,
+        "totalStructuralComplexity": 1,
+        "totalDataComplexity": 0,
+        "totalSystemComplexity": 1,
+        "package": "FastForward\\Framework\\ServiceProvider\\",
+        "pageRank": 0.41,
+        "afferentCoupling": 1,
+        "efferentCoupling": 4,
+        "instability": 0.8,
+        "numberOfUnitTests": 1,
+        "violations": {},
+        "_type": "Hal\\Metric\\ClassMetric"
+    },
+    "FastForward\\Framework\\ServiceProvider\\": {
+        "name": "FastForward\\Framework\\ServiceProvider\\",
+        "classes": [
+            "FastForward\\Framework\\ServiceProvider\\FrameworkServiceProvider"
+        ],
+        "incoming_class_dependencies": [
+            "FastForward\\Framework\\Tests\\ServiceProvider\\FrameworkServiceProviderTest"
+        ],
+        "incoming_package_dependencies": [
+            "FastForward\\Framework\\Tests\\ServiceProvider\\"
+        ],
+        "outgoing_class_dependencies": [
+            "FastForward\\Container\\ServiceProvider\\AggregateServiceProvider",
+            "FastForward\\Http\\ServiceProvider\\HttpServiceProvider",
+            "FastForward\\EventDispatcher\\ServiceProvider\\EventDispatcherServiceProvider",
+            "FastForward\\Clock\\ServiceProvider\\ClockServiceProvider"
+        ],
+        "outgoing_package_dependencies": [
+            "FastForward\\Container\\ServiceProvider\\",
+            "FastForward\\Http\\ServiceProvider\\",
+            "FastForward\\EventDispatcher\\ServiceProvider\\",
+            "FastForward\\Clock\\ServiceProvider\\"
+        ],
+        "abstraction": 0,
+        "instability": 0.8,
+        "dependent_instabilities": [],
+        "distance": 0.14142135623730948,
+        "normalized_distance": 0.19999999999999996,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\PackageMetric"
+    },
+    "tree": {
+        "name": "tree",
+        "depthOfInheritanceTree": 2,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\ProjectMetric"
+    },
+    "git": {
+        "name": "git",
+        "history": {
+            "2027-53": {
+                "nbFiles": 0,
+                "additions": 0,
+                "removes": 0
+            },
+            "2026-53": {
+                "nbFiles": 0,
+                "additions": 0,
+                "removes": 0
+            },
+            "2026-52": {
+                "nbFiles": 0,
+                "additions": 0,
+                "removes": 0
+            },
+            "2026-49": {
+                "nbFiles": 0,
+                "additions": 0,
+                "removes": 0
+            },
+            "2026-48": {
+                "nbFiles": 0,
+                "additions": 0,
+                "removes": 0
+            },
+            "2026-47": {
+                "nbFiles": 0,
+                "additions": 0,
+                "removes": 0
+            },
+            "2026-46": {
+                "nbFiles": 0,
+                "additions": 0,
+                "removes": 0
+            },
+            "2026-44": {
+                "nbFiles": 0,
+                "additions": 0,
+                "removes": 0
+            },
+            "2026-43": {
+                "nbFiles": 5,
+                "additions": 171,
+                "removes": 45
+            },
+            "2026-42": {
+                "nbFiles": 0,
+                "additions": 0,
+                "removes": 0
+            },
+            "2026-41": {
+                "nbFiles": 0,
+                "additions": 0,
+                "removes": 0
+            },
+            "2026-17": {
+                "nbFiles": 3,
+                "additions": 43,
+                "removes": 16
+            },
+            "2026-15": {
+                "nbFiles": 5,
+                "additions": 40,
+                "removes": 25
+            },
+            "2026-14": {
+                "nbFiles": 0,
+                "additions": 0,
+                "removes": 0
+            },
+            "2026-13": {
+                "nbFiles": 4,
+                "additions": 39,
+                "removes": 36
+            },
+            "2025-31": {
+                "nbFiles": 7,
+                "additions": 187,
+                "removes": 54
+            },
+            "2025-16": {
+                "nbFiles": 0,
+                "additions": 0,
+                "removes": 0
+            }
+        },
+        "authors": {
+            "GitHub": {
+                "nbFiles": 8,
+                "commits": 44,
+                "additions": 214,
+                "removes": 61
+            },
+            "Felipe Say\u00e3o Lobato Abreu": {
+                "nbFiles": 16,
+                "commits": 21,
+                "additions": 266,
+                "removes": 115
+            },
+            "github-actions": {
+                "nbFiles": 0,
+                "commits": 4,
+                "additions": 0,
+                "removes": 0
+            }
+        },
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\ProjectMetric"
+    },
+    ".php-cs-fixer.dist.php": {
+        "name": ".php-cs-fixer.dist.php",
+        "gitChanges": 1,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\FileMetric"
+    },
+    ".agents\/skills\/fast-forward-changelog\/examples\/contribution.php": {
+        "name": ".agents\/skills\/fast-forward-changelog\/examples\/contribution.php",
+        "gitChanges": 2,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\FileMetric"
+    },
+    "resources\/skills\/fast-forward-framework\/examples\/integration.php": {
+        "name": "resources\/skills\/fast-forward-framework\/examples\/integration.php",
+        "gitChanges": 1,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\FileMetric"
+    },
+    "tests\/ConsumerSkillTest.php": {
+        "name": "tests\/ConsumerSkillTest.php",
+        "gitChanges": 1,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\FileMetric"
+    },
+    "composer-dependency-analyser.php": {
+        "name": "composer-dependency-analyser.php",
+        "gitChanges": 1,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\FileMetric"
+    },
+    "src\/ServiceProvider\/FrameworkServiceProvider.php": {
+        "name": "src\/ServiceProvider\/FrameworkServiceProvider.php",
+        "gitChanges": 8,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\FileMetric"
+    },
+    "tests\/ServiceProvider\/FrameworkServiceProviderTest.php": {
+        "name": "tests\/ServiceProvider\/FrameworkServiceProviderTest.php",
+        "gitChanges": 8,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\FileMetric"
+    },
+    ".php-cs-fixer.php": {
+        "name": ".php-cs-fixer.php",
+        "gitChanges": 2,
+        "numberOfUnitTests": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\FileMetric"
+    },
+    "unitTesting": {
+        "name": "unitTesting",
+        "assertions": 80,
+        "tests": {
+            "FastForward\\Framework\\Tests\\ConsumerSkillTest": {
+                "nbExternals": 2,
+                "externals": [
+                    "PHPUnit\\Framework\\TestCase",
+                    "Symfony\\Component\\Process\\Process"
+                ],
+                "filename": "\/home\/runner\/work\/framework\/framework\/tests\/ConsumerSkillTest.php",
+                "classname": "FastForward\\Framework\\Tests\\ConsumerSkillTest",
+                "assertions": "2",
+                "time": "0.069473"
+            },
+            "FastForward\\Framework\\Tests\\ServiceProvider\\FrameworkServiceProviderTest": {
+                "nbExternals": 6,
+                "externals": [
+                    "PHPUnit\\Framework\\TestCase",
+                    "FastForward\\Framework\\ServiceProvider\\FrameworkServiceProvider",
+                    "FastForward\\EventDispatcher\\ServiceProvider\\EventDispatcherServiceProvider",
+                    "FastForward\\Http\\ServiceProvider\\HttpServiceProvider",
+                    "FastForward\\Clock\\ServiceProvider\\ClockServiceProvider",
+                    "FastForward\\Container\\Factory\\ServiceFactory"
+                ],
+                "filename": "\/home\/runner\/work\/framework\/framework\/tests\/ServiceProvider\/FrameworkServiceProviderTest.php",
+                "classname": "FastForward\\Framework\\Tests\\ServiceProvider\\FrameworkServiceProviderTest",
+                "assertions": "78",
+                "time": "0.008601"
+            }
+        },
+        "nbSuites": 2,
+        "nbCoveredClasses": 1,
+        "percentCoveredClasses": 33.33,
+        "nbUncoveredClasses": 2,
+        "percentUncoveredClasses": 66.67,
+        "violations": {},
+        "_type": "Hal\\Metric\\ProjectMetric"
+    },
+    "composer": {
+        "name": "composer",
+        "packages": {
+            "fast-forward\/clock": {
+                "latest": "1.2.0",
+                "license": [
+                    "MIT"
+                ],
+                "homepage": "https:\/\/php-fast-forward.github.io\/clock\/",
+                "description": "A PSR-20 compliant clock implementation for PHP, with support for time zones and a service provider for easy integration with Fast Forward Container.",
+                "time": "2026-12-28T18:53:22+00:00",
+                "zip": "https:\/\/api.github.com\/repos\/php-fast-forward\/clock\/zipball\/5056ee6cee2b46d474ca53468fafc464e7956c97",
+                "compare": true,
+                "type": "library",
+                "github_stars": 0,
+                "github_watchers": 0,
+                "github_forks": 0,
+                "github_open_issues": 2,
+                "download_total": 12082,
+                "download_monthly": 3350,
+                "download_daily": 252,
+                "favers": 0,
+                "name": "fast-forward\/clock",
+                "installed": "1.2.0",
+                "required": "^1.1",
+                "status": "latest"
+            },
+            "fast-forward\/config": {
+                "latest": "1.8.0",
+                "license": [
+                    "MIT"
+                ],
+                "homepage": "https:\/\/php-fast-forward.github.io\/config\/",
+                "description": "Fast Forward Config utility classes",
+                "time": "2026-12-28T18:54:30+00:00",
+                "zip": "https:\/\/api.github.com\/repos\/php-fast-forward\/config\/zipball\/bf7885b9e3524f0e338efb4f341d11ac07affaf0",
+                "compare": true,
+                "type": "library",
+                "github_stars": 0,
+                "github_watchers": 0,
+                "github_forks": 0,
+                "github_open_issues": 0,
+                "download_total": 20053,
+                "download_monthly": 4706,
+                "download_daily": 280,
+                "favers": 0,
+                "name": "fast-forward\/config",
+                "installed": "1.8.0",
+                "required": "^1.7.5",
+                "status": "latest"
+            },
+            "fast-forward\/container": {
+                "latest": "1.10.1",
+                "license": [
+                    "MIT"
+                ],
+                "homepage": "https:\/\/php-fast-forward.github.io\/container\/",
+                "description": "Fast Forward PSR-11 Container utility classes",
+                "time": "2026-10-18T08:00:17+00:00",
+                "zip": "https:\/\/api.github.com\/repos\/php-fast-forward\/container\/zipball\/a75dda2c8a9bd9cb2ef5bb25abc1a6b09de8a298",
+                "compare": true,
+                "type": "library",
+                "github_stars": 0,
+                "github_watchers": 0,
+                "github_forks": 0,
+                "github_open_issues": 2,
+                "download_total": 18782,
+                "download_monthly": 4625,
+                "download_daily": 240,
+                "favers": 0,
+                "name": "fast-forward\/container",
+                "installed": "1.10.1",
+                "required": "^1.10.1",
+                "status": "latest"
+            },
+            "fast-forward\/defer": {
+                "latest": "1.2.0",
+                "license": [
+                    "MIT"
+                ],
+                "homepage": "https:\/\/php-fast-forward.github.io\/defer\/",
+                "description": "Fast Forward Deferred Callbacks utility classes",
+                "time": "2026-12-28T18:55:10+00:00",
+                "zip": "https:\/\/api.github.com\/repos\/php-fast-forward\/defer\/zipball\/e3139b070879165328239643abd85b64dc4c84d9",
+                "compare": true,
+                "type": "library",
+                "github_stars": 0,
+                "github_watchers": 0,
+                "github_forks": 0,
+                "github_open_issues": 1,
+                "download_total": 2126,
+                "download_monthly": 180,
+                "download_daily": 17,
+                "favers": 0,
+                "name": "fast-forward\/defer",
+                "installed": "1.2.0",
+                "required": "^1.1",
+                "status": "latest"
+            },
+            "fast-forward\/enum": {
+                "latest": "0.3.0",
+                "license": [
+                    "MIT"
+                ],
+                "homepage": "https:\/\/github.com\/php-fast-forward\/enum",
+                "description": "Ergonomic utilities for PHP enums, including names, values, lookups, and option maps.",
+                "time": "2026-12-28T18:53:45+00:00",
+                "zip": "https:\/\/api.github.com\/repos\/php-fast-forward\/enum\/zipball\/ce362fe7beb16570921a3e17e33dba2e1092e9ed",
+                "compare": true,
+                "type": "library",
+                "github_stars": 0,
+                "github_watchers": 0,
+                "github_forks": 0,
+                "github_open_issues": 1,
+                "download_total": 1822,
+                "download_monthly": 217,
+                "download_daily": 59,
+                "favers": 0,
+                "name": "fast-forward\/enum",
+                "installed": "0.2.8",
+                "required": "^0.2",
+                "status": "outdated"
+            },
+            "fast-forward\/event-dispatcher": {
+                "latest": "1.2.0",
+                "license": [
+                    "MIT"
+                ],
+                "homepage": "https:\/\/php-fast-forward.github.io\/event-dispatcher\/",
+                "description": "Fast-Forward PSR-14  Event Dispatcher is a simple and fast event dispatcher for PHP.",
+                "time": "2026-12-28T18:53:33+00:00",
+                "zip": "https:\/\/api.github.com\/repos\/php-fast-forward\/event-dispatcher\/zipball\/da3003a9b8871cb38f9eb20eb6caec60d098e06b",
+                "compare": true,
+                "type": "library",
+                "github_stars": 0,
+                "github_watchers": 0,
+                "github_forks": 0,
+                "github_open_issues": 1,
+                "download_total": 2276,
+                "download_monthly": 346,
+                "download_daily": 59,
+                "favers": 0,
+                "name": "fast-forward\/event-dispatcher",
+                "installed": "1.2.0",
+                "required": "^1.1",
+                "status": "latest"
+            },
+            "fast-forward\/fork": {
+                "latest": "1.2.0",
+                "license": [
+                    "MIT"
+                ],
+                "homepage": "https:\/\/php-fast-forward.github.io\/fork\/",
+                "description": "A process manager for PHP that allows you to run multiple processes in parallel using the fork system call.",
+                "time": "2026-12-28T18:54:53+00:00",
+                "zip": "https:\/\/api.github.com\/repos\/php-fast-forward\/fork\/zipball\/9048a4aac4e190b525ef49e0c53cec85240f2523",
+                "compare": true,
+                "type": "library",
+                "github_stars": 0,
+                "github_watchers": 0,
+                "github_forks": 0,
+                "github_open_issues": 2,
+                "download_total": 2053,
+                "download_monthly": 221,
+                "download_daily": 59,
+                "favers": 0,
+                "name": "fast-forward\/fork",
+                "installed": "1.2.0",
+                "required": "^1.2",
+                "status": "latest"
+            },
+            "fast-forward\/http": {
+                "latest": "1.3.0",
+                "license": [
+                    "MIT"
+                ],
+                "homepage": "https:\/\/php-fast-forward.github.io\/http\/",
+                "description": "Fast Forward HTTP is a toolkit for building HTTP applications in PHP.",
+                "time": "2026-12-28T18:57:39+00:00",
+                "zip": "https:\/\/api.github.com\/repos\/php-fast-forward\/http\/zipball\/b528e06038a441c772644d93cbe91380133a5f44",
+                "compare": true,
+                "type": "library",
+                "github_stars": 0,
+                "github_watchers": 0,
+                "github_forks": 0,
+                "github_open_issues": 0,
+                "download_total": 2027,
+                "download_monthly": 179,
+                "download_daily": 19,
+                "favers": 0,
+                "name": "fast-forward\/http",
+                "installed": "1.3.0",
+                "required": "^1.2",
+                "status": "latest"
+            },
+            "fast-forward\/iterators": {
+                "latest": "1.4.0",
+                "license": [
+                    "MIT"
+                ],
+                "homepage": "https:\/\/php-fast-forward.github.io\/iterators\/",
+                "description": "A robust and optimized library for advanced PHP Iterators.",
+                "time": "2026-12-28T18:54:03+00:00",
+                "zip": "https:\/\/api.github.com\/repos\/php-fast-forward\/iterators\/zipball\/b21003694688a909be4b496fcdf9eaeae97b7d81",
+                "compare": true,
+                "type": "library",
+                "github_stars": 0,
+                "github_watchers": 0,
+                "github_forks": 0,
+                "github_open_issues": 1,
+                "download_total": 2163,
+                "download_monthly": 177,
+                "download_daily": 19,
+                "favers": 0,
+                "name": "fast-forward\/iterators",
+                "installed": "1.4.0",
+                "required": "^1.3",
+                "status": "latest"
+            }
+        },
+        "packages-installed": {
+            "fast-forward\/clock": "1.2.0",
+            "fast-forward\/config": "1.8.0",
+            "fast-forward\/container": "1.10.1",
+            "fast-forward\/defer": "1.2.0",
+            "fast-forward\/enum": "0.2.8",
+            "fast-forward\/event-dispatcher": "1.2.0",
+            "fast-forward\/fork": "1.2.0",
+            "fast-forward\/http": "1.3.0",
+            "fast-forward\/iterators": "1.4.0"
+        },
+        "violations": {},
+        "_type": "Hal\\Metric\\ProjectMetric"
+    },
+    "searches": {
+        "name": "searches",
+        "violations": {},
+        "_type": "Hal\\Metric\\SearchMetric"
+    }
+}
