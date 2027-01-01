@@ -34,7 +34,7 @@
         "fast-forward/enum": "^0.2",
         "fast-forward/event-dispatcher": "^1.1",
         "fast-forward/fork": "^1.1",
-        "fast-forward/http": "^1.2",
+        "fast-forward/http": "^1.3",
         "fast-forward/iterators": "^1.3"
     },
     "require-dev": {
