@@ -31,7 +31,7 @@
         "fast-forward/config": "^1.7.5",
         "fast-forward/container": "^1.10.1",
         "fast-forward/defer": "^1.1",
-        "fast-forward/enum": "^0.2",
+        "fast-forward/enum": "^0.3",
         "fast-forward/event-dispatcher": "^1.1",
         "fast-forward/fork": "^1.1",
         "fast-forward/http": "^1.2",
